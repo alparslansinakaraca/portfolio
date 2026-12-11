@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alparslan Sina Karaca – Frontend Geliştirici &amp; UI/UX Tasarımcı</title>
+  <meta name="description" content="Alparslan Sina Karaca portfolyosu – frontend geliştirici ve UI/UX tasarımcı. Web siteleri ve kullanıcı odaklı arayüzler.">
+  <meta name="theme-color" content="#06283D">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="src/css/main.css">
+</head>
+<body data-page="home" data-root="" data-active="home">
+
+  <!-- Üst menü – tüm sayfalarda ortak -->
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a href="index.html#home" class="logo" aria-label="Alparslan Sina Karaca – Anasayfa">
+      <span class="logo__mark">&lt;/&gt;</span>Alparslan Sina Karaca
+    </a>
+    <button class="nav-toggle" aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="site-nav">
+      <i class='bx bx-menu'></i>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Ana menü">
+      <a href="index.html#home" data-id="home">Anasayfa</a>
+      <a href="index.html#about" data-id="about">Hakkımda</a>
+      <a href="index.html#services" data-id="services">Hizmetler</a>
+      <a href="index.html#contact" data-id="contact">İletişim</a>
+    </nav>
+  </div>
+</header>
+
+
+  <main>
+    <section id="home" class="hero">
+  <div class="container hero__grid">
+    <div class="hero__content reveal">
+      <p class="hero__hello">Merhaba, ben</p>
+      <h1 class="hero__name text-gradient">Alparslan Sina Karaca</h1>
+      <p class="hero__role">Ve ben bir <span class="typewriter" data-roles="Frontend Geliştirici|Web Tasarımcı|UI/UX Tasarımcı"></span></p>
+      <p class="hero__text">
+        HTML5, CSS3 ve JavaScript ile hızlı, erişilebilir ve estetik web siteleri geliştiriyor; kullanıcı odaklı
+        arayüzler tasarlıyorum. Fikirlerinizi kusursuz dijital deneyimlere dönüştürüyorum.
+      </p>
+      <div class="hero__actions">
+        <a href="#services" class="btn btn--primary">Hizmetlerimi Keşfet <i class='bx bx-right-arrow-alt'></i></a>
+        <a href="#contact" class="btn btn--outline">Bana Ulaşın</a>
+      </div>
+      <!-- Sosyal medya ikonları – data-variant="social--light" ile koyu zeminde açık renk kullanılır -->
+<div class="social ">
+  <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+  <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class='bx bxl-github'></i></a>
+  <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><i class='bx bxl-facebook'></i></a>
+  <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><i class='bx bxl-instagram'></i></a>
+</div>
+
+    </div>
+
+    <div class="hero__media reveal" data-delay="2">
+      <div class="hero__photo"><img src="assets/images/profile.png" alt="Alparslan Sina Karaca fotoğrafı"></div>
+    </div>
+  </div>
+</section>
+
+    <section id="about" class="section about">
+  <div class="container about__grid">
+    <div class="about__media reveal">
+      <img src="assets/images/about.png" alt="Alparslan Sina Karaca hakkında" loading="lazy">
+    </div>
+    <div class="about__content reveal" data-delay="2">
+      <span class="section-head__eyebrow">Hakkımda</span>
+      <h2>Önemli olan <span class="text-gradient">dijital deneyimler</span> üretiyorum</h2>
+      <p class="about__subtitle">Ben bir Frontend Geliştiriciyim</p>
+      <p>Hızlı, erişilebilir ve estetik web deneyimleri tasarlıyor ve geliştiriyorum. Girişimlerin ve markaların fikirlerini kaliteli dijital ürünlere dönüştürmelerine yardımcı oluyorum.</p>
+      <div class="chips"><span class="chip"><i class='bx bx-check-circle'></i>HTML5 &amp; CSS3</span><span class="chip"><i class='bx bx-check-circle'></i>JavaScript</span><span class="chip"><i class='bx bx-check-circle'></i>UI/UX Tasarım</span></div>
+      <a href="pages/hakkimda.html" class="btn btn--primary">Devamını Oku <i class='bx bx-right-arrow-alt'></i></a>
+    </div>
+  </div>
+</section>
+
+    <section id="services" class="section section--soft services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-head__eyebrow">Neler Yapıyorum</span>
+      <h2><span class="text-gradient">Hizmetlerim</span></h2>
+      <p>Fikrinizi taslaktan yayına taşımak için ihtiyacınız olan her şey — tasarım ve geliştirme tek elden.</p>
+    </div>
+    <div class="services__grid">
+    <article class="service-card reveal" data-delay="1">
+      <div class="service-card__icon"><i class='bx bx-code'></i></div>
+      <h3>Web Geliştirme</h3>
+      <p>HTML5, CSS3 ve JavaScript ile hızlı, responsive ve etkileşimli web siteleri geliştiriyorum.</p>
+      <a href="pages/web-gelistirme.html" class="link-arrow">Devamını Oku <i class='bx bx-right-arrow-alt'></i></a>
+    </article>
+    <article class="service-card reveal" data-delay="2">
+      <div class="service-card__icon"><i class='bx bx-palette'></i></div>
+      <h3>UI/UX Tasarım</h3>
+      <p>Kullanıcı odaklı, sade ve estetik arayüz tasarımları; wireframe ve prototip çalışmalarıyla birlikte.</p>
+      <a href="pages/ui-ux-tasarim.html" class="link-arrow">Devamını Oku <i class='bx bx-right-arrow-alt'></i></a>
+    </article>
+    <article class="service-card reveal" data-delay="3">
+      <div class="service-card__icon"><i class='bx bx-layout'></i></div>
+      <h3>Açılış ve Kurumsal Sayfalar</h3>
+      <p>Markanızı öne çıkaran, ziyaretçiyi harekete geçiren açılış sayfaları ve kurumsal tanıtım siteleri.</p>
+      <a href="pages/acilis-sayfalari.html" class="link-arrow">Devamını Oku <i class='bx bx-right-arrow-alt'></i></a>
+    </article>
+    </div>
+  </div>
+</section>
+
+    <section id="contact" class="section contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-head__eyebrow">İletişim</span>
+      <h2>Bana <span class="text-gradient">Ulaşın</span></h2>
+      <p>Aklınızda bir proje mi var? Bana mesaj gönderin, bir iş günü içinde dönüş yapayım.</p>
+    </div>
+
+    <div class="contact__grid">
+      <div class="contact__info reveal">
+        <h3>Birlikte çalışalım</h3>
+        <p>Fikrinizi, hedeflerinizi ve takviminizi anlatın. Önerilerimi ve net bir tahmini seve seve paylaşırım.</p>
+        <div class="info-list">
+          <a class="info-item" href="mailto:iletisim@alparslansinakaraca.com"><i class='bx bx-envelope'></i><div><small>E-posta</small><strong>iletisim@alparslansinakaraca.com</strong></div></a>
+          <a class="info-item" href="tel:+905550000000"><i class='bx bx-phone'></i><div><small>Telefon</small><strong>+90 555 000 00 00</strong></div></a>
+          <div class="info-item"><i class='bx bx-map'></i><div><small>Konum</small><strong>İstanbul, Türkiye</strong></div></div>
+        </div>
+        <!-- Sosyal medya ikonları – data-variant="social--light" ile koyu zeminde açık renk kullanılır -->
+<div class="social ">
+  <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+  <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class='bx bxl-github'></i></a>
+  <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><i class='bx bxl-facebook'></i></a>
+  <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><i class='bx bxl-instagram'></i></a>
+</div>
+
+      </div>
+
+      <form class="contact-form reveal" data-delay="2" novalidate>
+        <div class="form-row">
+          <div class="field"><label for="c-name">Ad Soyad <span>*</span></label>
+            <input id="c-name" name="name" type="text" autocomplete="name" placeholder="Adınız ve soyadınız"><p class="field__error"></p></div>
+          <div class="field"><label for="c-email">E-posta Adresi <span>*</span></label>
+            <input id="c-email" name="email" type="email" autocomplete="email" placeholder="ornek@eposta.com"><p class="field__error"></p></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label for="c-phone">Telefon Numarası</label>
+            <input id="c-phone" name="phone" type="tel" autocomplete="tel" placeholder="+90 5xx xxx xx xx"><p class="field__error"></p></div>
+          <div class="field"><label for="c-subject">Konu <span>*</span></label>
+            <input id="c-subject" name="subject" type="text" placeholder="Size nasıl yardımcı olabilirim?"><p class="field__error"></p></div>
+        </div>
+        <div class="field"><label for="c-message">Mesajınız <span>*</span></label>
+          <textarea id="c-message" name="message" placeholder="Projenizden kısaca bahsedin..."></textarea><p class="field__error"></p></div>
+
+        <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button type="submit" class="btn btn--primary"><span class="btn__label">Mesajı Gönder</span> <i class='bx bx-send'></i></button>
+        <div class="form-status" role="status" aria-live="polite"></div>
+        <p class="form-note">Bilgileriniz yalnızca mesajınıza yanıt vermek için kullanılır.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- Alt bilgi – tüm sayfalarda ortak -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div>
+        <a href="index.html#home" class="logo"><span class="logo__mark">&lt;/&gt;</span>Alparslan Sina Karaca</a>
+        <p>Frontend Geliştirici — hızlı, erişilebilir ve estetik dijital deneyimler üretiyor.</p>
+        <!-- Sosyal medya ikonları – data-variant="social--light" ile koyu zeminde açık renk kullanılır -->
+<div class="social social--light">
+  <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+  <a href="https://github.com" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><i class='bx bxl-github'></i></a>
+  <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook" title="Facebook"><i class='bx bxl-facebook'></i></a>
+  <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><i class='bx bxl-instagram'></i></a>
+</div>
+
+      </div>
+      <div>
+        <h4>Hızlı Bağlantılar</h4>
+        <ul>
+          <li><a href="index.html#home">Anasayfa</a></li>
+          <li><a href="index.html#about">Hakkımda</a></li>
+          <li><a href="index.html#services">Hizmetler</a></li>
+          <li><a href="index.html#contact">İletişim</a></li>
+          <li><a href="pages/hakkimda.html">Hakkımda (detaylı)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hizmetler</h4>
+        <ul>
+          <li><a href="pages/web-gelistirme.html">Web Geliştirme</a></li>
+          <li><a href="pages/ui-ux-tasarim.html">UI/UX Tasarım</a></li>
+          <li><a href="pages/acilis-sayfalari.html">Açılış ve Kurumsal Sayfalar</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">© <span class="year"></span> Alparslan Sina Karaca — Tüm Hakları Saklıdır</div>
+  </div>
+</footer>
+
+  <button class="back-to-top" aria-label="Yukarı çık"><i class='bx bx-up-arrow-alt'></i></button>
+
+
+  <noscript><p style="padding:6rem 1.5rem;text-align:center">Bu site için JavaScript gereklidir.</p></noscript>
+
+  <!-- JS dosyaları yalnızca FONKSİYON içerir; HTML bileşenlerini include.js yükler -->
+  <script src="src/js/config/site.config.js"></script>
+  <script src="src/js/core/include.js"></script>
+  <script src="src/js/modules/header.js"></script>
+  <script src="src/js/modules/typewriter.js"></script>
+  <script src="src/js/modules/reveal.js"></script>
+  <script src="src/js/modules/contact-form.js"></script>
+  <script src="src/js/modules/ui.js"></script>
+  <script src="src/js/main.js"></script>
+</body>
+</html>

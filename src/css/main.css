@@ -1,0 +1,22 @@
+/* ==========================================================
+   main.css  –  Tüm stil dosyalarının giriş noktası
+   Sıra önemlidir: base → components → pages
+   ========================================================== */
+@import url("base/variables.css");
+@import url("base/reset.css");
+@import url("base/typography.css");
+@import url("base/layout.css");
+
+@import url("components/buttons.css");
+@import url("components/section-head.css");
+@import url("components/header.css");
+@import url("components/hero.css");
+@import url("components/about.css");
+@import url("components/services.css");
+@import url("components/contact.css");
+@import url("components/footer.css");
+@import url("components/back-to-top.css");
+@import url("components/page-hero.css");
+
+@import url("pages/about-page.css");
+@import url("pages/service-detail.css");

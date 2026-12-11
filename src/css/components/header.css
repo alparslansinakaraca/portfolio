@@ -1,0 +1,42 @@
+.site-header {
+  position: fixed; inset: 0 0 auto 0; z-index: 100; height: var(--header-h);
+  background: rgba(6, 40, 61, .72); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(255, 255, 255, .08);
+  transition: background .3s, box-shadow .3s;
+}
+.site-header.is-scrolled { background: rgba(6, 40, 61, .96); box-shadow: 0 8px 24px rgba(0, 0, 0, .2); }
+.site-header__inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+
+.logo { display: inline-flex; align-items: center; gap: .65rem; color: #fff; font-weight: 800; font-size: 1.3rem; letter-spacing: -.01em; }
+.logo__mark {
+  display: grid; place-items: center; min-width: 38px; height: 38px; padding: 0 .5rem; border-radius: 12px;
+  background: var(--gradient-brand); font-size: .85rem; letter-spacing: -.02em; font-family: ui-monospace, "SF Mono", Consolas, monospace; font-weight: 800; color: #fff;
+  box-shadow: 0 6px 16px rgba(34, 195, 214, .4);
+}
+
+.site-nav { display: flex; align-items: center; gap: .25rem; }
+.site-nav a { position: relative; padding: .5rem .95rem; color: rgba(255, 255, 255, .78); font-weight: 600; font-size: .98rem; transition: color .25s; }
+.site-nav a::after {
+  content: ""; position: absolute; left: .95rem; right: .95rem; bottom: .15rem; height: 2px; border-radius: 2px;
+  background: var(--color-aqua); transform: scaleX(0); transform-origin: left; transition: transform .3s var(--ease);
+}
+.site-nav a:hover, .site-nav a.active { color: #fff; }
+.site-nav a:hover::after, .site-nav a.active::after { transform: scaleX(1); }
+
+.nav-toggle { display: none; width: 44px; height: 44px; border-radius: 12px; color: #fff; font-size: 1.9rem; place-items: center; }
+.nav-toggle:hover { background: rgba(255, 255, 255, .1); }
+
+@media (max-width: 860px) {
+  .nav-toggle { display: grid; }
+  .site-nav {
+    position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; align-items: stretch; gap: 0;
+    padding: 0 1.25rem; background: var(--color-deep);
+    max-height: 0; overflow: hidden; transition: max-height .4s var(--ease), padding .4s var(--ease);
+  }
+  .site-nav.is-open { max-height: 420px; padding: .75rem 1.25rem 1.25rem; box-shadow: 0 20px 30px rgba(0, 0, 0, .25); }
+  .site-nav a { padding: .9rem .5rem; font-size: 1.05rem; border-bottom: 1px solid rgba(255, 255, 255, .07); }
+  .site-nav a::after { display: none; }
+  .site-nav a.active { color: var(--color-aqua); }
+}
+
+@media (max-width: 420px) { .logo { font-size: 1.05rem; gap: .5rem; } }

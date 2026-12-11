@@ -1,0 +1,12 @@
+/* Alt sayfaların (About, Service) üst başlık alanı */
+.page-hero {
+  padding: calc(var(--header-h) + 4rem) 0 4.5rem; color: #fff; text-align: center; position: relative; overflow: hidden;
+  background: radial-gradient(circle at 85% 10%, rgba(34, 195, 214, .35), transparent 45%), var(--gradient-deep);
+}
+.page-hero::after { content: ""; position: absolute; width: 380px; height: 380px; left: -120px; bottom: -220px; border-radius: 50%; background: rgba(34, 195, 214, .12); }
+.page-hero h1 { color: #fff; font-size: clamp(2.2rem, 5vw, 3.4rem); margin: 1rem 0 .75rem; }
+.page-hero p { color: rgba(255, 255, 255, .8); max-width: 640px; margin-inline: auto; font-size: 1.1rem; }
+.breadcrumb { display: inline-flex; align-items: center; gap: .5rem; font-size: .9rem; color: rgba(255, 255, 255, .7); }
+.breadcrumb a { color: var(--color-aqua); font-weight: 600; }
+.breadcrumb a:hover { text-decoration: underline; }
+.breadcrumb i { font-size: 1.1rem; }

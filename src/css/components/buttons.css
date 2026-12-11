@@ -1,0 +1,36 @@
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  padding: .85rem 1.8rem; border-radius: 999px;
+  font-weight: 600; font-size: 1rem; line-height: 1.2;
+  border: 2px solid transparent; cursor: pointer;
+  transition: transform .25s var(--ease), box-shadow .25s var(--ease), background .25s, color .25s, border-color .25s;
+}
+.btn i { font-size: 1.25rem; transition: transform .25s var(--ease); }
+.btn:hover i.bx-right-arrow-alt { transform: translateX(4px); }
+
+.btn--primary { background: var(--gradient-brand); color: #fff; box-shadow: 0 10px 24px rgba(14, 127, 168, .35); }
+.btn--primary:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(14, 127, 168, .45); }
+
+.btn--outline { border-color: var(--color-primary); color: var(--color-primary); background: transparent; }
+.btn--outline:hover { background: var(--color-primary); color: #fff; transform: translateY(-2px); }
+
+.btn--light { background: #fff; color: var(--color-deep); }
+.btn--light:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(0, 0, 0, .25); }
+
+.btn[disabled] { opacity: .7; cursor: progress; transform: none; }
+
+.link-arrow { display: inline-flex; align-items: center; gap: .35rem; font-weight: 700; color: var(--color-primary); transition: gap .25s var(--ease), color .25s; }
+.link-arrow i { font-size: 1.3rem; }
+.link-arrow:hover { gap: .65rem; color: var(--color-primary-d); }
+
+/* Sosyal ikonlar (hero, contact, footer ortak) */
+.social { display: flex; gap: .75rem; flex-wrap: wrap; }
+.social a {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 44px; height: 44px; border-radius: 50%;
+  border: 2px solid var(--color-primary); color: var(--color-primary); font-size: 1.35rem;
+  transition: transform .25s var(--ease), background .25s, color .25s, box-shadow .25s;
+}
+.social a:hover { background: var(--color-primary); color: #fff; transform: translateY(-4px); box-shadow: 0 10px 20px rgba(14, 127, 168, .35); }
+.social--light a { border-color: rgba(255, 255, 255, .35); color: #fff; }
+.social--light a:hover { background: var(--color-aqua); border-color: var(--color-aqua); color: var(--color-deep); }

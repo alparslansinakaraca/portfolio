@@ -1,0 +1,36 @@
+/* Tasarım token'ları – renkleri yalnızca buradan değiştirin */
+:root {
+  /* Deniz mavisi paleti */
+  --color-deep:      #06283D;   /* derin okyanus (koyu zeminler) */
+  --color-deeper:    #041C2C;   /* footer */
+  --color-primary:   #0E7FA8;   /* ana deniz mavisi */
+  --color-primary-d: #0A5C80;   /* hover / koyu ton */
+  --color-aqua:      #22C3D6;   /* turkuaz vurgu */
+  --color-foam:      #EAF6FA;   /* açık köpük mavisi (yumuşak zemin) */
+  --color-foam-2:    #F5FBFD;
+  --color-accent:    #FFB454;   /* kum / güneş – yıldız ve küçük vurgular */
+
+  --color-bg:        #FFFFFF;
+  --color-text:      #0F2A3A;
+  --color-muted:     #4B6475;
+  --color-border:    #D3E6EE;
+  --color-error:     #C93C4A;
+  --color-success:   #168A6A;
+
+  --gradient-brand: linear-gradient(135deg, var(--color-primary) 0%, var(--color-aqua) 100%);
+  --gradient-deep:  linear-gradient(135deg, var(--color-deep) 0%, var(--color-primary-d) 100%);
+
+  /* Tipografi */
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+
+  /* Ölçüler */
+  --header-h: 76px;
+  --container: 1180px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --shadow-sm: 0 2px 10px rgba(6, 40, 61, .06);
+  --shadow-md: 0 12px 30px rgba(6, 40, 61, .10);
+  --shadow-lg: 0 24px 60px rgba(6, 40, 61, .18);
+  --ease: cubic-bezier(.22, .61, .36, 1);
+}
